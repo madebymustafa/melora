@@ -1,0 +1,13 @@
+[
+  { "file": "oblomov.jpg", "title": "Oblomov", "author": "Ivan Goncharov", "shape": "square" },
+  { "file": "dune.jpg", "title": "Dune", "author": "Frank Herbert", "shape": "square" },
+  { "file": "ikigai.jpg", "title": "Ikigai", "author": "Héctor García, Francesc Miralles", "shape": "portrait" },
+  { "file": "sapiens.jpg", "title": "Sapiens", "author": "Yuval Noah Harari", "shape": "square" },
+  { "file": "the-lord-of-the-rings.jpg", "title": "The Lord of the Rings", "author": "J.R.R. Tolkien", "shape": "square" },
+  { "file": "1984.jpg", "title": "1984", "author": "George Orwell", "shape": "square" },
+  { "file": "the-art-of-war.jpg", "title": "The Art of War", "author": "Sun Tzu", "shape": "square" },
+  { "file": "the-queen-of-hearts.jpg", "title": "The Queen of Hearts", "author": "Kimmery Martin", "shape": "square" },
+  { "file": "the-burning-island.jpg", "title": "The Burning Island", "author": "Hester Young", "shape": "square" },
+  { "file": "the-antidote-for-everything.jpg", "title": "The Antidote for Everything", "author": "Kimmery Martin", "shape": "square" },
+  { "file": "happy-you-know-it.jpg", "title": "Happy & You Know It", "author": "Laura Hankin", "shape": "square" }
+]
