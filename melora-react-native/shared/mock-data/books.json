@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "book-oblomov",
+    "title": "Oblomov",
+    "subtitle": "A Novel",
+    "authorId": "author-goncharov",
+    "narratorId": "narrator-ruth-calloway",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-classics",
+      "cat-philosophy"
+    ],
+    "synopsis": "Ilya Oblomov, a landowner in St. Petersburg, has promised himself a new life for the hundredth time, yet he seldom leaves his bed. Friends, a loyal servant and a restless acquaintance each try to pull him back into the world. The novel turns a single languid morning into a tender study of idleness and the dream of a better self.",
+    "durationSeconds": 14041,
+    "releaseYear": 1859,
+    "language": "English",
+    "rating": 4.1,
+    "ratingCount": 3120,
+    "tags": [
+      "slow-burn",
+      "russian-lit",
+      "satire"
+    ],
+    "coverImage": "cover-oblomov",
+    "coverColor": "#4F4339",
+    "chapters": [
+      {
+        "id": "book-oblomov-ch01",
+        "title": "Chapter 1: Ilya Ilyich Wakes Late",
+        "durationSeconds": 2565
+      },
+      {
+        "id": "book-oblomov-ch02",
+        "title": "Chapter 2: Visitors on Gorokhovaya",
+        "durationSeconds": 932
+      },
+      {
+        "id": "book-oblomov-ch03",
+        "title": "Chapter 3: Letters from Oblomovka",
+        "durationSeconds": 1106
+      },
+      {
+        "id": "book-oblomov-ch04",
+        "title": "Chapter 4: Zakhar and the Dust",
+        "durationSeconds": 905
+      },
+      {
+        "id": "book-oblomov-ch05",
+        "title": "Chapter 5: A Summons to Vyborg Side",
+        "durationSeconds": 1076
+      },
+      {
+        "id": "book-oblomov-ch06",
+        "title": "Chapter 6: Olga in the Garden",
+        "durationSeconds": 3201
+      },
+      {
+        "id": "book-oblomov-ch07",
+        "title": "Chapter 7: Stolz Returns",
+        "durationSeconds": 3075
+      },
+      {
+        "id": "book-oblomov-ch08",
+        "title": "Chapter 8: The Long Sleep",
+        "durationSeconds": 1181
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-dune",
+    "title": "Dune",
+    "subtitle": null,
+    "authorId": "author-herbert",
+    "narratorId": "narrator-julian-marsh",
+    "seriesId": "series-dune",
+    "categoryIds": [
+      "cat-sci-fi",
+      "cat-adventure"
+    ],
+    "synopsis": "A young noble family is sent to govern a desert world that is the only source of a spice vital to interstellar travel. When a betrayal leaves the household in ruins, its heir must survive among the desert people and learn their ways. The story weighs ambition, prophecy and the price of power.",
+    "durationSeconds": 74000,
+    "releaseYear": 1965,
+    "language": "English",
+    "rating": 4.7,
+    "ratingCount": 98200,
+    "tags": [
+      "sci-fi",
+      "desert",
+      "politics"
+    ],
+    "coverImage": "cover-dune",
+    "coverColor": "#9A4F2C",
+    "chapters": [
+      {
+        "id": "book-dune-ch01",
+        "title": "Chapter 1: The Summons",
+        "durationSeconds": 7800
+      },
+      {
+        "id": "book-dune-ch02",
+        "title": "Chapter 2: Caladan Farewell",
+        "durationSeconds": 6900
+      },
+      {
+        "id": "book-dune-ch03",
+        "title": "Chapter 3: Arrakis Landing",
+        "durationSeconds": 8100
+      },
+      {
+        "id": "book-dune-ch04",
+        "title": "Chapter 4: The Desert Way",
+        "durationSeconds": 7400
+      },
+      {
+        "id": "book-dune-ch05",
+        "title": "Chapter 5: Spice Country",
+        "durationSeconds": 7650
+      },
+      {
+        "id": "book-dune-ch06",
+        "title": "Chapter 6: The Betrayal",
+        "durationSeconds": 6800
+      },
+      {
+        "id": "book-dune-ch07",
+        "title": "Chapter 7: Among the Fremen",
+        "durationSeconds": 7200
+      },
+      {
+        "id": "book-dune-ch08",
+        "title": "Chapter 8: The Water Trial",
+        "durationSeconds": 8300
+      },
+      {
+        "id": "book-dune-ch09",
+        "title": "Chapter 9: Sandworms",
+        "durationSeconds": 7050
+      },
+      {
+        "id": "book-dune-ch10",
+        "title": "Chapter 10: The Prophecy",
+        "durationSeconds": 6800
+      }
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "book-ikigai",
+    "title": "Ikigai",
+    "subtitle": null,
+    "authorId": "author-hector-garcia",
+    "narratorId": "narrator-priya-desai",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-philosophy"
+    ],
+    "synopsis": "A short, reflective guide to finding a sense of purpose in everyday life, drawn from the Japanese idea of ikigai. Each chapter pairs a small story with a practical question for the listener. The book suggests that a long and steady life often rests on small routines and a few things worth getting up for.",
+    "durationSeconds": 10200,
+    "releaseYear": 2016,
+    "language": "English",
+    "rating": 4.2,
+    "ratingCount": 41200,
+    "tags": [
+      "mindfulness",
+      "japanese-culture",
+      "life-purpose"
+    ],
+    "coverImage": "cover-ikigai",
+    "coverColor": "#A04E42",
+    "chapters": [
+      {
+        "id": "book-ikigai-ch01",
+        "title": "Chapter 1: Why Get Up",
+        "durationSeconds": 1200
+      },
+      {
+        "id": "book-ikigai-ch02",
+        "title": "Chapter 2: Morning Habits",
+        "durationSeconds": 1350
+      },
+      {
+        "id": "book-ikigai-ch03",
+        "title": "Chapter 3: Small Routines",
+        "durationSeconds": 1250
+      },
+      {
+        "id": "book-ikigai-ch04",
+        "title": "Chapter 4: Flow",
+        "durationSeconds": 1300
+      },
+      {
+        "id": "book-ikigai-ch05",
+        "title": "Chapter 5: Friends and Purpose",
+        "durationSeconds": 1280
+      },
+      {
+        "id": "book-ikigai-ch06",
+        "title": "Chapter 6: Letting Go",
+        "durationSeconds": 1270
+      },
+      {
+        "id": "book-ikigai-ch07",
+        "title": "Chapter 7: Slowing Down",
+        "durationSeconds": 1250
+      },
+      {
+        "id": "book-ikigai-ch08",
+        "title": "Chapter 8: A Daily Practice",
+        "durationSeconds": 1300
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-sapiens",
+    "title": "Sapiens",
+    "subtitle": null,
+    "authorId": "author-harari",
+    "narratorId": "narrator-gideon-ashford",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-historical",
+      "cat-philosophy"
+    ],
+    "synopsis": "A sweeping account of how Homo sapiens came to dominate the planet, from small bands of foragers to global empires and markets. The book follows the shared myths, money and empires that let strangers cooperate at scale. It ends by asking what our species might become next.",
+    "durationSeconds": 53300,
+    "releaseYear": 2014,
+    "language": "English",
+    "rating": 4.6,
+    "ratingCount": 87300,
+    "tags": [
+      "history",
+      "anthropology",
+      "big-ideas"
+    ],
+    "coverImage": "cover-sapiens",
+    "coverColor": "#B05712",
+    "chapters": [
+      {
+        "id": "book-sapiens-ch01",
+        "title": "Chapter 1: A Crowded Planet",
+        "durationSeconds": 4200
+      },
+      {
+        "id": "book-sapiens-ch02",
+        "title": "Chapter 2: The Cognitive Revolution",
+        "durationSeconds": 4650
+      },
+      {
+        "id": "book-sapiens-ch03",
+        "title": "Chapter 3: The Agricultural Trap",
+        "durationSeconds": 4400
+      },
+      {
+        "id": "book-sapiens-ch04",
+        "title": "Chapter 4: Imagined Orders",
+        "durationSeconds": 4100
+      },
+      {
+        "id": "book-sapiens-ch05",
+        "title": "Chapter 5: Pillars of Civilization",
+        "durationSeconds": 4800
+      },
+      {
+        "id": "book-sapiens-ch06",
+        "title": "Chapter 6: Money and Trust",
+        "durationSeconds": 4550
+      },
+      {
+        "id": "book-sapiens-ch07",
+        "title": "Chapter 7: Empire of Ideas",
+        "durationSeconds": 4300
+      },
+      {
+        "id": "book-sapiens-ch08",
+        "title": "Chapter 8: Religion Without Gods",
+        "durationSeconds": 4700
+      },
+      {
+        "id": "book-sapiens-ch09",
+        "title": "Chapter 9: The Scientific Turn",
+        "durationSeconds": 4450
+      },
+      {
+        "id": "book-sapiens-ch10",
+        "title": "Chapter 10: Capital and Growth",
+        "durationSeconds": 4250
+      },
+      {
+        "id": "book-sapiens-ch11",
+        "title": "Chapter 11: Unity of Humankind",
+        "durationSeconds": 4600
+      },
+      {
+        "id": "book-sapiens-ch12",
+        "title": "Chapter 12: The Path Ahead",
+        "durationSeconds": 4300
+      }
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "book-the-lord-of-the-rings",
+    "title": "The Lord of the Rings",
+    "subtitle": null,
+    "authorId": "author-tolkien",
+    "narratorId": "narrator-ruth-calloway",
+    "seriesId": "series-lotr",
+    "categoryIds": [
+      "cat-fantasy",
+      "cat-adventure"
+    ],
+    "synopsis": "A small hobbit inherits a ring that carries a darkness strong enough to threaten every land he knows. He sets out with eight companions on a journey across wild country, facing old enemies and fresh betrayals. The tale is about friendship, courage and the slow weight of temptation.",
+    "durationSeconds": 78900,
+    "releaseYear": 1954,
+    "language": "English",
+    "rating": 4.8,
+    "ratingCount": 152000,
+    "tags": [
+      "epic-fantasy",
+      "quest",
+      "middle-earth"
+    ],
+    "coverImage": "cover-the-lord-of-the-rings",
+    "coverColor": "#815A42",
+    "chapters": [
+      {
+        "id": "book-the-lord-of-the-rings-ch01",
+        "title": "Chapter 1: A Long-Expected Party",
+        "durationSeconds": 5200
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch02",
+        "title": "Chapter 2: The Shadow of the Past",
+        "durationSeconds": 5800
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch03",
+        "title": "Chapter 3: Three Is Company",
+        "durationSeconds": 6100
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch04",
+        "title": "Chapter 4: A Short Cut to Mushrooms",
+        "durationSeconds": 5500
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch05",
+        "title": "Chapter 5: Fog on the Barrow-downs",
+        "durationSeconds": 5900
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch06",
+        "title": "Chapter 6: Bree",
+        "durationSeconds": 5400
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch07",
+        "title": "Chapter 7: Many Meetings",
+        "durationSeconds": 5700
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch08",
+        "title": "Chapter 8: The Council of Elrond",
+        "durationSeconds": 6000
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch09",
+        "title": "Chapter 9: The Ring Goes South",
+        "durationSeconds": 5600
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch10",
+        "title": "Chapter 10: A Journey in the Dark",
+        "durationSeconds": 5300
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch11",
+        "title": "Chapter 11: The Bridge of Khazad-dum",
+        "durationSeconds": 5750
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch12",
+        "title": "Chapter 12: Lothlorien",
+        "durationSeconds": 5450
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch13",
+        "title": "Chapter 13: The Breaking of the Fellowship",
+        "durationSeconds": 5650
+      },
+      {
+        "id": "book-the-lord-of-the-rings-ch14",
+        "title": "Chapter 14: The Great River",
+        "durationSeconds": 5550
+      }
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "book-the-two-towers",
+    "title": "The Two Towers",
+    "subtitle": null,
+    "authorId": "author-tolkien",
+    "narratorId": "narrator-ruth-calloway",
+    "seriesId": "series-lotr",
+    "categoryIds": [
+      "cat-fantasy",
+      "cat-adventure"
+    ],
+    "synopsis": "The fellowship is broken and its members follow separate roads. One pair crosses a grim wasteland toward a dark land with an unreliable guide, while the others rally a threatened kingdom against a gathering army. Loyalty is tested on both paths as the shadow in the east grows longer.",
+    "durationSeconds": 99500,
+    "releaseYear": 1954,
+    "language": "English",
+    "rating": 4.8,
+    "ratingCount": 98400,
+    "tags": [
+      "epic-fantasy",
+      "quest",
+      "middle-earth"
+    ],
+    "coverImage": "cover-the-two-towers",
+    "coverColor": "#24382F",
+    "chapters": [
+      {
+        "id": "book-the-two-towers-ch01",
+        "title": "Chapter 1: The Road to Isengard",
+        "durationSeconds": 5400
+      },
+      {
+        "id": "book-the-two-towers-ch02",
+        "title": "Chapter 2: The Riders of Rohan",
+        "durationSeconds": 5100
+      },
+      {
+        "id": "book-the-two-towers-ch03",
+        "title": "Chapter 3: The Hornburg",
+        "durationSeconds": 6000
+      },
+      {
+        "id": "book-the-two-towers-ch04",
+        "title": "Chapter 4: Treebeard",
+        "durationSeconds": 4800
+      },
+      {
+        "id": "book-the-two-towers-ch05",
+        "title": "Chapter 5: The White Rider",
+        "durationSeconds": 5500
+      },
+      {
+        "id": "book-the-two-towers-ch06",
+        "title": "Chapter 6: The King of the Golden Hall",
+        "durationSeconds": 5900
+      },
+      {
+        "id": "book-the-two-towers-ch07",
+        "title": "Chapter 7: Helm's Deep",
+        "durationSeconds": 6200
+      },
+      {
+        "id": "book-the-two-towers-ch08",
+        "title": "Chapter 8: The Voice of Saruman",
+        "durationSeconds": 4700
+      },
+      {
+        "id": "book-the-two-towers-ch09",
+        "title": "Chapter 9: The Palantir",
+        "durationSeconds": 5300
+      },
+      {
+        "id": "book-the-two-towers-ch10",
+        "title": "Chapter 10: The Taming of Sméagol",
+        "durationSeconds": 5000
+      },
+      {
+        "id": "book-the-two-towers-ch11",
+        "title": "Chapter 11: The Passage of the Marshes",
+        "durationSeconds": 4900
+      },
+      {
+        "id": "book-the-two-towers-ch12",
+        "title": "Chapter 12: The Black Gate Is Closed",
+        "durationSeconds": 5600
+      },
+      {
+        "id": "book-the-two-towers-ch13",
+        "title": "Chapter 13: Of Herbs and Stewed Rabbit",
+        "durationSeconds": 4500
+      },
+      {
+        "id": "book-the-two-towers-ch14",
+        "title": "Chapter 14: The Window on the West",
+        "durationSeconds": 5200
+      },
+      {
+        "id": "book-the-two-towers-ch15",
+        "title": "Chapter 15: The Forbidden Pool",
+        "durationSeconds": 4400
+      },
+      {
+        "id": "book-the-two-towers-ch16",
+        "title": "Chapter 16: Journey to the Cross-roads",
+        "durationSeconds": 4600
+      },
+      {
+        "id": "book-the-two-towers-ch17",
+        "title": "Chapter 17: The Stairs of Cirith Ungol",
+        "durationSeconds": 5100
+      },
+      {
+        "id": "book-the-two-towers-ch18",
+        "title": "Chapter 18: Shelob's Lair",
+        "durationSeconds": 5800
+      },
+      {
+        "id": "book-the-two-towers-ch19",
+        "title": "Chapter 19: The Choices of Master Samwise",
+        "durationSeconds": 5500
+      }
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "book-1984",
+    "title": "1984",
+    "subtitle": null,
+    "authorId": "author-orwell",
+    "narratorId": "narrator-theo-harlan",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-sci-fi",
+      "cat-classics"
+    ],
+    "synopsis": "In a province ruled by a single party that watches every move, a clerk named Winston quietly keeps a forbidden diary. His small rebellion draws him into a dangerous relationship and into the machinery of the state itself. The novel asks what remains of a person when language, memory and truth can be rewritten at will.",
+    "durationSeconds": 39600,
+    "releaseYear": 1949,
+    "language": "English",
+    "rating": 4.5,
+    "ratingCount": 210000,
+    "tags": [
+      "dystopia",
+      "political",
+      "classic"
+    ],
+    "coverImage": "cover-1984",
+    "coverColor": "#9B251A",
+    "chapters": [
+      {
+        "id": "book-1984-ch01",
+        "title": "Chapter 1: A Cold Day in April",
+        "durationSeconds": 3400
+      },
+      {
+        "id": "book-1984-ch02",
+        "title": "Chapter 2: The Diary",
+        "durationSeconds": 4100
+      },
+      {
+        "id": "book-1984-ch03",
+        "title": "Chapter 3: Memory Holes",
+        "durationSeconds": 3800
+      },
+      {
+        "id": "book-1984-ch04",
+        "title": "Chapter 4: The Ministry",
+        "durationSeconds": 3600
+      },
+      {
+        "id": "book-1984-ch05",
+        "title": "Chapter 5: A Forbidden Meeting",
+        "durationSeconds": 4200
+      },
+      {
+        "id": "book-1984-ch06",
+        "title": "Chapter 6: Rumors of a Brotherhood",
+        "durationSeconds": 4000
+      },
+      {
+        "id": "book-1984-ch07",
+        "title": "Chapter 7: Room 101",
+        "durationSeconds": 3900
+      },
+      {
+        "id": "book-1984-ch08",
+        "title": "Chapter 8: Doublethink",
+        "durationSeconds": 4300
+      },
+      {
+        "id": "book-1984-ch09",
+        "title": "Chapter 9: Newspeak",
+        "durationSeconds": 3700
+      },
+      {
+        "id": "book-1984-ch10",
+        "title": "Chapter 10: The Last Page",
+        "durationSeconds": 4600
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-the-art-of-war",
+    "title": "The Art of War",
+    "subtitle": null,
+    "authorId": "author-sun-tzu",
+    "narratorId": "narrator-owen-tate",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-strategy",
+      "cat-classics"
+    ],
+    "synopsis": "A short treatise on war as an art of preparation, deception and timing. Each chapter addresses a different part of conflict, from planning and terrain to the use of spies. Its advice reads as useful to generals, executives and anyone competing for a goal.",
+    "durationSeconds": 6150,
+    "releaseYear": 1910,
+    "language": "English",
+    "rating": 4.4,
+    "ratingCount": 52000,
+    "tags": [
+      "strategy",
+      "short",
+      "classic"
+    ],
+    "coverImage": "cover-the-art-of-war",
+    "coverColor": "#5B4244",
+    "chapters": [
+      {
+        "id": "book-the-art-of-war-ch01",
+        "title": "Chapter 1: Laying Plans",
+        "durationSeconds": 420
+      },
+      {
+        "id": "book-the-art-of-war-ch02",
+        "title": "Chapter 2: Waging War",
+        "durationSeconds": 520
+      },
+      {
+        "id": "book-the-art-of-war-ch03",
+        "title": "Chapter 3: Attack by Stratagem",
+        "durationSeconds": 480
+      },
+      {
+        "id": "book-the-art-of-war-ch04",
+        "title": "Chapter 4: Tactical Dispositions",
+        "durationSeconds": 460
+      },
+      {
+        "id": "book-the-art-of-war-ch05",
+        "title": "Chapter 5: Energy",
+        "durationSeconds": 510
+      },
+      {
+        "id": "book-the-art-of-war-ch06",
+        "title": "Chapter 6: Weak Points and Strong",
+        "durationSeconds": 440
+      },
+      {
+        "id": "book-the-art-of-war-ch07",
+        "title": "Chapter 7: Maneuvering",
+        "durationSeconds": 470
+      },
+      {
+        "id": "book-the-art-of-war-ch08",
+        "title": "Chapter 8: Variation in Tactics",
+        "durationSeconds": 500
+      },
+      {
+        "id": "book-the-art-of-war-ch09",
+        "title": "Chapter 9: The Army on the March",
+        "durationSeconds": 430
+      },
+      {
+        "id": "book-the-art-of-war-ch10",
+        "title": "Chapter 10: Terrain",
+        "durationSeconds": 490
+      },
+      {
+        "id": "book-the-art-of-war-ch11",
+        "title": "Chapter 11: The Nine Situations",
+        "durationSeconds": 460
+      },
+      {
+        "id": "book-the-art-of-war-ch12",
+        "title": "Chapter 12: The Attack by Fire",
+        "durationSeconds": 450
+      },
+      {
+        "id": "book-the-art-of-war-ch13",
+        "title": "Chapter 13: The Use of Spies",
+        "durationSeconds": 520
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-happy-you-know-it",
+    "title": "Happy & You Know It",
+    "subtitle": null,
+    "authorId": "author-laura-hankin",
+    "narratorId": "narrator-marisol-quinn",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-romance"
+    ],
+    "synopsis": "A struggling musician takes a job entertaining toddlers at a wealthy Manhattan playgroup and soon finds herself in the middle of the mothers' rivalries. Each woman has her own idea of the perfect family, and the group's glossy surface begins to crack. A sharp comedy about status, ambition and the pressures of modern parenting.",
+    "durationSeconds": 35250,
+    "releaseYear": 2020,
+    "language": "English",
+    "rating": 3.9,
+    "ratingCount": 28000,
+    "tags": [
+      "satire",
+      "motherhood",
+      "social-media"
+    ],
+    "coverImage": "cover-happy-you-know-it",
+    "coverColor": "#8A6234",
+    "chapters": [
+      {
+        "id": "book-happy-you-know-it-ch01",
+        "title": "Chapter 1: The Gig",
+        "durationSeconds": 3000
+      },
+      {
+        "id": "book-happy-you-know-it-ch02",
+        "title": "Chapter 2: Playdate",
+        "durationSeconds": 3300
+      },
+      {
+        "id": "book-happy-you-know-it-ch03",
+        "title": "Chapter 3: The Hostess",
+        "durationSeconds": 3150
+      },
+      {
+        "id": "book-happy-you-know-it-ch04",
+        "title": "Chapter 4: Wellness Class",
+        "durationSeconds": 3400
+      },
+      {
+        "id": "book-happy-you-know-it-ch05",
+        "title": "Chapter 5: Lunch Rules",
+        "durationSeconds": 3100
+      },
+      {
+        "id": "book-happy-you-know-it-ch06",
+        "title": "Chapter 6: First Cracks",
+        "durationSeconds": 3250
+      },
+      {
+        "id": "book-happy-you-know-it-ch07",
+        "title": "Chapter 7: Parents' Night",
+        "durationSeconds": 3350
+      },
+      {
+        "id": "book-happy-you-know-it-ch08",
+        "title": "Chapter 8: The Post",
+        "durationSeconds": 3050
+      },
+      {
+        "id": "book-happy-you-know-it-ch09",
+        "title": "Chapter 9: Who Is Watching",
+        "durationSeconds": 3200
+      },
+      {
+        "id": "book-happy-you-know-it-ch10",
+        "title": "Chapter 10: Fallout",
+        "durationSeconds": 3300
+      },
+      {
+        "id": "book-happy-you-know-it-ch11",
+        "title": "Chapter 11: Happy Endings",
+        "durationSeconds": 3150
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-the-queen-of-hearts",
+    "title": "The Queen of Hearts",
+    "subtitle": null,
+    "authorId": "author-kimmery-martin",
+    "narratorId": "narrator-lena-okafor",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-romance"
+    ],
+    "synopsis": "Two emergency physicians who met as residents have been best friends for years, sharing long shifts and private secrets. When a man from one friend's past returns to the city, old wounds reopen and both women must face what they never said. A story about loyalty, ambition and the choices made in the name of care.",
+    "durationSeconds": 37450,
+    "releaseYear": 2018,
+    "language": "English",
+    "rating": 4.0,
+    "ratingCount": 9400,
+    "tags": [
+      "medical",
+      "friendship",
+      "drama"
+    ],
+    "coverImage": "cover-the-queen-of-hearts",
+    "coverColor": "#2F6F6B",
+    "chapters": [
+      {
+        "id": "book-the-queen-of-hearts-ch01",
+        "title": "Chapter 1: The Night Shift",
+        "durationSeconds": 2900
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch02",
+        "title": "Chapter 2: Residency Days",
+        "durationSeconds": 3300
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch03",
+        "title": "Chapter 3: A Familiar Name",
+        "durationSeconds": 3100
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch04",
+        "title": "Chapter 4: Trauma Bay",
+        "durationSeconds": 3000
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch05",
+        "title": "Chapter 5: Old Promises",
+        "durationSeconds": 3450
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch06",
+        "title": "Chapter 6: The Reunion",
+        "durationSeconds": 2950
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch07",
+        "title": "Chapter 7: Second Opinion",
+        "durationSeconds": 3250
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch08",
+        "title": "Chapter 8: The Dinner",
+        "durationSeconds": 3150
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch09",
+        "title": "Chapter 9: What Was Said",
+        "durationSeconds": 3050
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch10",
+        "title": "Chapter 10: Rounds",
+        "durationSeconds": 3350
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch11",
+        "title": "Chapter 11: Confession",
+        "durationSeconds": 2850
+      },
+      {
+        "id": "book-the-queen-of-hearts-ch12",
+        "title": "Chapter 12: Morning Light",
+        "durationSeconds": 3100
+      }
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "book-the-burning-island",
+    "title": "The Burning Island",
+    "subtitle": null,
+    "authorId": "author-hester-young",
+    "narratorId": "narrator-theo-harlan",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-mystery",
+      "cat-gothic"
+    ],
+    "synopsis": "A woman with a fragile secret takes on a high-profile missing-child case on the Big Island of Hawaii. The search leads into fog-covered forests and old stories that locals would rather not repeat. As the case grows stranger, her own past begins to surface.",
+    "durationSeconds": 40000,
+    "releaseYear": 2019,
+    "language": "English",
+    "rating": 4.1,
+    "ratingCount": 6100,
+    "tags": [
+      "thriller",
+      "hawaii",
+      "supernatural"
+    ],
+    "coverImage": "cover-the-burning-island",
+    "coverColor": "#205347",
+    "chapters": [
+      {
+        "id": "book-the-burning-island-ch01",
+        "title": "Chapter 1: The Missing Girl",
+        "durationSeconds": 3400
+      },
+      {
+        "id": "book-the-burning-island-ch02",
+        "title": "Chapter 2: Fog on the Volcano",
+        "durationSeconds": 3250
+      },
+      {
+        "id": "book-the-burning-island-ch03",
+        "title": "Chapter 3: The Search Party",
+        "durationSeconds": 3500
+      },
+      {
+        "id": "book-the-burning-island-ch04",
+        "title": "Chapter 4: Old Stories",
+        "durationSeconds": 3300
+      },
+      {
+        "id": "book-the-burning-island-ch05",
+        "title": "Chapter 5: A Locked Cabin",
+        "durationSeconds": 3450
+      },
+      {
+        "id": "book-the-burning-island-ch06",
+        "title": "Chapter 6: The Forest Road",
+        "durationSeconds": 3150
+      },
+      {
+        "id": "book-the-burning-island-ch07",
+        "title": "Chapter 7: Unanswered Calls",
+        "durationSeconds": 3380
+      },
+      {
+        "id": "book-the-burning-island-ch08",
+        "title": "Chapter 8: Ash and Rain",
+        "durationSeconds": 3420
+      },
+      {
+        "id": "book-the-burning-island-ch09",
+        "title": "Chapter 9: The Witness",
+        "durationSeconds": 3280
+      },
+      {
+        "id": "book-the-burning-island-ch10",
+        "title": "Chapter 10: Buried Records",
+        "durationSeconds": 3350
+      },
+      {
+        "id": "book-the-burning-island-ch11",
+        "title": "Chapter 11: The Lava Field",
+        "durationSeconds": 3320
+      },
+      {
+        "id": "book-the-burning-island-ch12",
+        "title": "Chapter 12: Daylight",
+        "durationSeconds": 3200
+      }
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "book-the-antidote-for-everything",
+    "title": "The Antidote for Everything",
+    "subtitle": null,
+    "authorId": "author-kimmery-martin",
+    "narratorId": "narrator-marisol-quinn",
+    "seriesId": null,
+    "categoryIds": [
+      "cat-romance"
+    ],
+    "synopsis": "Two doctors at a Charleston clinic, close friends and colleagues, face a choice between their patients and their jobs. As pressure from above grows, the question of who gets care, and who decides, drives the story forward. The novel explores what it costs to stand up for what is right inside a workplace built on hierarchy.",
+    "durationSeconds": 39500,
+    "releaseYear": 2020,
+    "language": "English",
+    "rating": 3.8,
+    "ratingCount": 3400,
+    "tags": [
+      "medicine",
+      "friendship",
+      "ethics"
+    ],
+    "coverImage": "cover-the-antidote-for-everything",
+    "coverColor": "#B24839",
+    "chapters": [
+      {
+        "id": "book-the-antidote-for-everything-ch01",
+        "title": "Chapter 1: Clinic Hours",
+        "durationSeconds": 3500
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch02",
+        "title": "Chapter 2: The Partnership",
+        "durationSeconds": 3700
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch03",
+        "title": "Chapter 3: Night Call",
+        "durationSeconds": 3400
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch04",
+        "title": "Chapter 4: A Policy Memo",
+        "durationSeconds": 3600
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch05",
+        "title": "Chapter 5: Patients First",
+        "durationSeconds": 3650
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch06",
+        "title": "Chapter 6: The Review Board",
+        "durationSeconds": 3550
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch07",
+        "title": "Chapter 7: Sides",
+        "durationSeconds": 3450
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch08",
+        "title": "Chapter 8: Off the Record",
+        "durationSeconds": 3750
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch09",
+        "title": "Chapter 9: The Vote",
+        "durationSeconds": 3500
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch10",
+        "title": "Chapter 10: Fallout in Charleston",
+        "durationSeconds": 3600
+      },
+      {
+        "id": "book-the-antidote-for-everything-ch11",
+        "title": "Chapter 11: The Choice",
+        "durationSeconds": 3800
+      }
+    ],
+    "isPremium": false
+  }
+]
