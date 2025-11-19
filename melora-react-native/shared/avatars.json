@@ -1,0 +1,142 @@
+{
+  "people": [
+    {
+      "name": "avatar-person-01",
+      "figmaFrame": "Rating & Reviews",
+      "usedAs": "reviewer"
+    },
+    {
+      "name": "avatar-person-02",
+      "figmaFrame": "Rating & Reviews",
+      "usedAs": "reviewer"
+    },
+    {
+      "name": "avatar-person-03",
+      "figmaFrame": "Rating & Reviews",
+      "usedAs": "reviewer"
+    },
+    {
+      "name": "avatar-person-04",
+      "figmaFrame": "Rating & Reviews",
+      "usedAs": "reviewer"
+    },
+    {
+      "name": "avatar-person-05",
+      "figmaFrame": "Rating & Reviews",
+      "usedAs": "reviewer"
+    },
+    {
+      "name": "avatar-person-06",
+      "figmaFrame": "Feed",
+      "usedAs": "user"
+    },
+    {
+      "name": "avatar-person-07",
+      "figmaFrame": "Feed",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-08",
+      "figmaFrame": "Feed",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-09",
+      "figmaFrame": "Public profile",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-10",
+      "figmaFrame": "Messages",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-11",
+      "figmaFrame": "Messages",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-12",
+      "figmaFrame": "Messages",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-13",
+      "figmaFrame": "Leaderboards",
+      "usedAs": "leaderboard"
+    },
+    {
+      "name": "avatar-person-14",
+      "figmaFrame": "Leaderboards",
+      "usedAs": "leaderboard"
+    },
+    {
+      "name": "avatar-person-15",
+      "figmaFrame": "Leaderboards",
+      "usedAs": "leaderboard"
+    },
+    {
+      "name": "avatar-person-16",
+      "figmaFrame": "Leaderboards",
+      "usedAs": "leaderboard"
+    },
+    {
+      "name": "avatar-person-17",
+      "figmaFrame": "Choose narrator",
+      "usedAs": "friend"
+    },
+    {
+      "name": "avatar-person-18",
+      "figmaFrame": "Kids mode",
+      "usedAs": "user"
+    }
+  ],
+  "authors": [
+    {
+      "name": "avatar-author-herbert",
+      "author": "Frank Herbert"
+    },
+    {
+      "name": "avatar-author-harari",
+      "author": "Yuval Noah Harari"
+    }
+  ],
+  "narrators": [
+    {
+      "name": "avatar-narrator-01",
+      "narrator": "Leighton Pugh"
+    }
+  ],
+  "characters": [
+    {
+      "name": "avatar-character-dune-paul",
+      "book": "Dune",
+      "character": "Paul Atreides"
+    },
+    {
+      "name": "avatar-character-dune-chani",
+      "book": "Dune",
+      "character": "Chani"
+    },
+    {
+      "name": "avatar-character-dune-duncan",
+      "book": "Dune",
+      "character": "Duncan Idaho"
+    },
+    {
+      "name": "avatar-character-dune-jessica",
+      "book": "Dune",
+      "character": "Lady Jessica"
+    },
+    {
+      "name": "avatar-character-dune-leto",
+      "book": "Dune",
+      "character": "Duke Leto Atreides"
+    },
+    {
+      "name": "avatar-character-dune-baron",
+      "book": "Dune",
+      "character": "Baron Vladimir Harkonnen"
+    }
+  ]
+}
