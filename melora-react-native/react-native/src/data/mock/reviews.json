@@ -1,0 +1,459 @@
+[
+  {
+    "id": "review-001",
+    "bookId": "book-oblomov",
+    "userName": "Maya R.",
+    "rating": 4,
+    "text": "Slow, funny and oddly tender. The first hour is a nap, and I mean that as praise.",
+    "tags": [
+      "character-driven",
+      "classic"
+    ],
+    "likes": 42,
+    "comments": 3,
+    "date": "2026-10-12"
+  },
+  {
+    "id": "review-002",
+    "bookId": "book-oblomov",
+    "userName": "Devon K.",
+    "rating": 3,
+    "text": "The voice work on Zakhar made the servant my favorite character.",
+    "tags": [
+      "humor",
+      "slow"
+    ],
+    "likes": 9,
+    "comments": 1,
+    "date": "2026-10-12"
+  },
+  {
+    "id": "review-003",
+    "bookId": "book-oblomov",
+    "userName": "Grace T.",
+    "rating": 5,
+    "text": "A whole novel about getting out of bed, and somehow I finished it in two days.",
+    "tags": [
+      "slow-burn",
+      "satire"
+    ],
+    "likes": 27,
+    "comments": 2,
+    "date": "2026-10-19"
+  },
+  {
+    "id": "review-004",
+    "bookId": "book-dune",
+    "userName": "Nate P.",
+    "rating": 5,
+    "text": "The desert politics are dense but rewarding. Listen at a walking pace.",
+    "tags": [
+      "epic",
+      "politics"
+    ],
+    "likes": 64,
+    "comments": 5,
+    "date": "2026-10-20"
+  },
+  {
+    "id": "review-005",
+    "bookId": "book-dune",
+    "userName": "Kenji M.",
+    "rating": 4,
+    "text": "Paul's inner monologue carries the first half. The worm chapters are unforgettable.",
+    "tags": [
+      "sci-fi",
+      "intense"
+    ],
+    "likes": 22,
+    "comments": 2,
+    "date": "2026-10-24"
+  },
+  {
+    "id": "review-006",
+    "bookId": "book-dune",
+    "userName": "Lila H.",
+    "rating": 5,
+    "text": "I came for the sandworms and stayed for the ecology and the religion.",
+    "tags": [
+      "world-building",
+      "religion"
+    ],
+    "likes": 38,
+    "comments": 4,
+    "date": "2026-11-01"
+  },
+  {
+    "id": "review-007",
+    "bookId": "book-ikigai",
+    "userName": "Sofia L.",
+    "rating": 4,
+    "text": "Short, warm and practical. I started a morning walk after the second chapter.",
+    "tags": [
+      "self-help",
+      "mindful"
+    ],
+    "likes": 51,
+    "comments": 6,
+    "date": "2026-10-14"
+  },
+  {
+    "id": "review-008",
+    "bookId": "book-ikigai",
+    "userName": "Ben T.",
+    "rating": 3,
+    "text": "Pleasant but thin in places. Some examples felt a bit too neat.",
+    "tags": [
+      "reflective"
+    ],
+    "likes": 8,
+    "comments": 0,
+    "date": "2026-10-16"
+  },
+  {
+    "id": "review-009",
+    "bookId": "book-ikigai",
+    "userName": "Hannah B.",
+    "rating": 5,
+    "text": "Listened on a long drive and kept pausing to think. Calm narration.",
+    "tags": [
+      "calm",
+      "japanese-culture"
+    ],
+    "likes": 19,
+    "comments": 2,
+    "date": "2026-11-03"
+  },
+  {
+    "id": "review-010",
+    "bookId": "book-sapiens",
+    "userName": "Iris W.",
+    "rating": 5,
+    "text": "Ambitious and fast-moving. The chapter on money and trust reframed my week.",
+    "tags": [
+      "history",
+      "big-ideas"
+    ],
+    "likes": 110,
+    "comments": 14,
+    "date": "2026-10-08"
+  },
+  {
+    "id": "review-011",
+    "bookId": "book-sapiens",
+    "userName": "Oscar D.",
+    "rating": 4,
+    "text": "Opinionated, but that is the fun of it. Argue with the author while you listen.",
+    "tags": [
+      "opinionated",
+      "thought-provoking"
+    ],
+    "likes": 37,
+    "comments": 5,
+    "date": "2026-10-22"
+  },
+  {
+    "id": "review-012",
+    "bookId": "book-sapiens",
+    "userName": "Mara J.",
+    "rating": 4,
+    "text": "Long at fifteen hours, but Gideon Ashford keeps the history moving.",
+    "tags": [
+      "history",
+      "narration"
+    ],
+    "likes": 15,
+    "comments": 1,
+    "date": "2026-11-05"
+  },
+  {
+    "id": "review-013",
+    "bookId": "book-the-lord-of-the-rings",
+    "userName": "Devon K.",
+    "rating": 5,
+    "text": "The Shire chapters are slower than I remembered, and that is exactly why the road hurts later.",
+    "tags": [
+      "epic",
+      "friendship"
+    ],
+    "likes": 88,
+    "comments": 9,
+    "date": "2026-10-09"
+  },
+  {
+    "id": "review-014",
+    "bookId": "book-the-lord-of-the-rings",
+    "userName": "Kenji M.",
+    "rating": 5,
+    "text": "Ruth Calloway's voices for Gollum and Gandalf are the best I have heard.",
+    "tags": [
+      "narration",
+      "classic"
+    ],
+    "likes": 61,
+    "comments": 4,
+    "date": "2026-10-17"
+  },
+  {
+    "id": "review-015",
+    "bookId": "book-the-lord-of-the-rings",
+    "userName": "Nate P.",
+    "rating": 4,
+    "text": "Long journey, big payoff. I wanted more of the Riders of Rohan.",
+    "tags": [
+      "fantasy",
+      "quest"
+    ],
+    "likes": 24,
+    "comments": 2,
+    "date": "2026-11-02"
+  },
+  {
+    "id": "review-016",
+    "bookId": "book-1984",
+    "userName": "Hannah B.",
+    "rating": 5,
+    "text": "Chilling and more relevant every year. The diary sections hit hardest.",
+    "tags": [
+      "dystopia",
+      "political"
+    ],
+    "likes": 143,
+    "comments": 16,
+    "date": "2026-10-05"
+  },
+  {
+    "id": "review-017",
+    "bookId": "book-1984",
+    "userName": "Maya R.",
+    "rating": 4,
+    "text": "Bleak as expected. Theo Harlan's low register makes it feel like a whisper.",
+    "tags": [
+      "dark",
+      "tense"
+    ],
+    "likes": 40,
+    "comments": 3,
+    "date": "2026-10-15"
+  },
+  {
+    "id": "review-018",
+    "bookId": "book-1984",
+    "userName": "Sofia L.",
+    "rating": 4,
+    "text": "The Room 101 chapter stayed with me for days.",
+    "tags": [
+      "psychological"
+    ],
+    "likes": 29,
+    "comments": 2,
+    "date": "2026-11-04"
+  },
+  {
+    "id": "review-019",
+    "bookId": "book-the-art-of-war",
+    "userName": "Ben T.",
+    "rating": 4,
+    "text": "Short and sharp. I listened twice, once for the lessons and once for the examples.",
+    "tags": [
+      "strategy",
+      "short"
+    ],
+    "likes": 33,
+    "comments": 3,
+    "date": "2026-10-11"
+  },
+  {
+    "id": "review-020",
+    "bookId": "book-the-art-of-war",
+    "userName": "Lila H.",
+    "rating": 3,
+    "text": "Dense in a few spots, but the sections on terrain are practical.",
+    "tags": [
+      "strategy",
+      "classic"
+    ],
+    "likes": 12,
+    "comments": 1,
+    "date": "2026-10-21"
+  },
+  {
+    "id": "review-021",
+    "bookId": "book-the-art-of-war",
+    "userName": "Grace T.",
+    "rating": 5,
+    "text": "Owen Tate's delivery makes every line sound like a warning. Great for a commute.",
+    "tags": [
+      "short",
+      "commute"
+    ],
+    "likes": 26,
+    "comments": 2,
+    "date": "2026-11-06"
+  },
+  {
+    "id": "review-022",
+    "bookId": "book-happy-you-know-it",
+    "userName": "Iris W.",
+    "rating": 4,
+    "text": "Laugh-out-loud funny about playgroup politics. The mothers feel real, even when they are awful.",
+    "tags": [
+      "funny",
+      "satire"
+    ],
+    "likes": 52,
+    "comments": 7,
+    "date": "2026-10-13"
+  },
+  {
+    "id": "review-023",
+    "bookId": "book-happy-you-know-it",
+    "userName": "Oscar D.",
+    "rating": 3,
+    "text": "The first chapters lean on stereotypes before the story gets sharp.",
+    "tags": [
+      "social",
+      "slow"
+    ],
+    "likes": 11,
+    "comments": 1,
+    "date": "2026-10-27"
+  },
+  {
+    "id": "review-024",
+    "bookId": "book-happy-you-know-it",
+    "userName": "Mara J.",
+    "rating": 4,
+    "text": "Marisol Quinn gives every mom her own voice. Perfect for a long walk.",
+    "tags": [
+      "narration",
+      "witty"
+    ],
+    "likes": 20,
+    "comments": 2,
+    "date": "2026-11-07"
+  },
+  {
+    "id": "review-025",
+    "bookId": "book-the-queen-of-hearts",
+    "userName": "Sofia L.",
+    "rating": 4,
+    "text": "Two friends, a hospital and a past neither will admit. The ER details are gripping.",
+    "tags": [
+      "medical",
+      "friendship"
+    ],
+    "likes": 34,
+    "comments": 4,
+    "date": "2026-10-18"
+  },
+  {
+    "id": "review-026",
+    "bookId": "book-the-queen-of-hearts",
+    "userName": "Hannah B.",
+    "rating": 3,
+    "text": "Some dialogue felt contrived, but Lena Okafor carried the emotional scenes.",
+    "tags": [
+      "drama"
+    ],
+    "likes": 9,
+    "comments": 1,
+    "date": "2026-10-28"
+  },
+  {
+    "id": "review-027",
+    "bookId": "book-the-queen-of-hearts",
+    "userName": "Kenji M.",
+    "rating": 4,
+    "text": "Good for fans of hospital dramas. The reunion chapter had me hooked.",
+    "tags": [
+      "medical",
+      "tense"
+    ],
+    "likes": 15,
+    "comments": 2,
+    "date": "2026-11-01"
+  },
+  {
+    "id": "review-028",
+    "bookId": "book-the-burning-island",
+    "userName": "Nate P.",
+    "rating": 4,
+    "text": "The Hawaiian fog and forests make the setting feel alive. Theo Harlan suits the dread.",
+    "tags": [
+      "thriller",
+      "atmospheric"
+    ],
+    "likes": 23,
+    "comments": 2,
+    "date": "2026-10-25"
+  },
+  {
+    "id": "review-029",
+    "bookId": "book-the-burning-island",
+    "userName": "Devon K.",
+    "rating": 3,
+    "text": "Twists are fine, but the supernatural threads felt underdeveloped.",
+    "tags": [
+      "mystery"
+    ],
+    "likes": 7,
+    "comments": 0,
+    "date": "2026-11-02"
+  },
+  {
+    "id": "review-030",
+    "bookId": "book-the-burning-island",
+    "userName": "Maya R.",
+    "rating": 5,
+    "text": "Could not stop. The missing-child case kept me up two nights in a row.",
+    "tags": [
+      "thriller",
+      "suspense"
+    ],
+    "likes": 47,
+    "comments": 5,
+    "date": "2026-11-05"
+  },
+  {
+    "id": "review-031",
+    "bookId": "book-the-antidote-for-everything",
+    "userName": "Grace T.",
+    "rating": 4,
+    "text": "A timely story about who gets care and who decides. Smart and angry.",
+    "tags": [
+      "ethics",
+      "workplace"
+    ],
+    "likes": 18,
+    "comments": 2,
+    "date": "2026-10-30"
+  },
+  {
+    "id": "review-032",
+    "bookId": "book-the-antidote-for-everything",
+    "userName": "Ben T.",
+    "rating": 3,
+    "text": "Leans on genre patterns, but I liked the friendships.",
+    "tags": [
+      "friendship"
+    ],
+    "likes": 6,
+    "comments": 0,
+    "date": "2026-11-04"
+  },
+  {
+    "id": "review-033",
+    "bookId": "book-the-antidote-for-everything",
+    "userName": "Lila H.",
+    "rating": 4,
+    "text": "Marisol Quinn makes the clinic conversations feel lived-in.",
+    "tags": [
+      "narration",
+      "workplace"
+    ],
+    "likes": 12,
+    "comments": 1,
+    "date": "2026-11-06"
+  }
+]
