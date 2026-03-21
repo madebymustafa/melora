@@ -1,0 +1,92 @@
+[
+  {
+    "id": "author-goncharov",
+    "name": "Ivan Goncharov",
+    "bio": "Russian novelist (1812-1891) known for the portrait of the idle gentleman in Oblomov and for his sharp observation of provincial life.",
+    "born": "1812",
+    "avatarSymbol": "book.fill",
+    "followers": 8420,
+    "avatarImage": "avatar-author-goncharov"
+  },
+  {
+    "id": "author-herbert",
+    "name": "Frank Herbert",
+    "bio": "American science fiction writer (1920-1986) whose desert epic Dune became one of the most celebrated novels of its genre.",
+    "born": "1920",
+    "avatarSymbol": "sparkles",
+    "followers": 58200,
+    "avatarImage": "avatar-author-herbert"
+  },
+  {
+    "id": "author-hector-garcia",
+    "name": "Héctor García",
+    "bio": "Spanish writer and co-author, with Francesc Miralles, of Ikigai, a book about the Japanese idea of a reason for being.",
+    "born": "n/a",
+    "avatarSymbol": "leaf.fill",
+    "followers": 22100,
+    "avatarImage": "avatar-person-05"
+  },
+  {
+    "id": "author-harari",
+    "name": "Yuval Noah Harari",
+    "bio": "Israeli historian (born 1976) and author of Sapiens, a survey of human history from the Stone Age to the present.",
+    "born": "1976",
+    "avatarSymbol": "globe.europe.africa.fill",
+    "followers": 61800,
+    "avatarImage": "avatar-author-harari"
+  },
+  {
+    "id": "author-tolkien",
+    "name": "J.R.R. Tolkien",
+    "bio": "English philologist and writer (1892-1973) who created Middle-earth and wrote The Lord of the Rings.",
+    "born": "1892",
+    "avatarSymbol": "wand.and.stars",
+    "followers": 92400,
+    "avatarImage": "avatar-person-06"
+  },
+  {
+    "id": "author-orwell",
+    "name": "George Orwell",
+    "bio": "English novelist and essayist (1903-1950) known for Animal Farm and the dystopian novel 1984.",
+    "born": "1903",
+    "avatarSymbol": "eye.fill",
+    "followers": 88300,
+    "avatarImage": "avatar-author-orwell"
+  },
+  {
+    "id": "author-sun-tzu",
+    "name": "Sun Tzu",
+    "bio": "Ancient Chinese military strategist traditionally credited with The Art of War, a short treatise on planning and conflict.",
+    "born": "c. 544 BCE",
+    "avatarSymbol": "shield.fill",
+    "followers": 61240,
+    "avatarImage": "avatar-person-07"
+  },
+  {
+    "id": "author-laura-hankin",
+    "name": "Laura Hankin",
+    "bio": "Novelist whose satirical book Happy & You Know It follows a musician among Manhattan's parenting circles.",
+    "born": "n/a",
+    "avatarSymbol": "music.note",
+    "followers": 7800,
+    "avatarImage": "avatar-person-02"
+  },
+  {
+    "id": "author-kimmery-martin",
+    "name": "Kimmery Martin",
+    "bio": "Emergency physician and novelist whose debut, The Queen of Hearts, was published in 2018.",
+    "born": "n/a",
+    "avatarSymbol": "stethoscope",
+    "followers": 6400,
+    "avatarImage": "avatar-person-04"
+  },
+  {
+    "id": "author-hester-young",
+    "name": "Hester Young",
+    "bio": "Novelist known for the Charlie Cates psychological thrillers, with a Master's degree in English from the University of Hawaii at Manoa.",
+    "born": "n/a",
+    "avatarSymbol": "binoculars.fill",
+    "followers": 4100,
+    "avatarImage": "avatar-person-03"
+  }
+]
