@@ -1,0 +1,66 @@
+[
+  {
+    "id": "narrator-marisol-quinn",
+    "name": "Marisol Quinn",
+    "bio": "Warm, unhurried reader with a stage background, known for romance and family sagas.",
+    "avatarSymbol": "theatermasks.fill",
+    "followers": 14200,
+    "avatarImage": "avatar-person-17"
+  },
+  {
+    "id": "narrator-theo-harlan",
+    "name": "Theo Harlan",
+    "bio": "Low-register narrator who specializes in gothic and mystery titles with a slow build.",
+    "avatarSymbol": "mic.fill",
+    "followers": 9830,
+    "avatarImage": "avatar-person-13"
+  },
+  {
+    "id": "narrator-priya-desai",
+    "name": "Priya Desai",
+    "bio": "Bright, lively voice with a gift for dialogue and wordplay across all ages.",
+    "avatarSymbol": "waveform",
+    "followers": 17650,
+    "avatarImage": "avatar-person-14"
+  },
+  {
+    "id": "narrator-gideon-ashford",
+    "name": "Gideon Ashford",
+    "bio": "Measured, classical delivery favored for philosophy, history and epics.",
+    "avatarSymbol": "book.fill",
+    "followers": 6410,
+    "avatarImage": "avatar-person-15"
+  },
+  {
+    "id": "narrator-lena-okafor",
+    "name": "Lena Okafor",
+    "bio": "Expressive reader who brings out the inner voices of morally complex characters.",
+    "avatarSymbol": "person.wave.2.fill",
+    "followers": 12075,
+    "avatarImage": "avatar-person-16"
+  },
+  {
+    "id": "narrator-julian-marsh",
+    "name": "Julian Marsh",
+    "bio": "Brisk, cinematic narrator suited to adventure and science fiction.",
+    "avatarSymbol": "mic.fill",
+    "followers": 11340,
+    "avatarImage": "avatar-person-10"
+  },
+  {
+    "id": "narrator-ruth-calloway",
+    "name": "Ruth Calloway",
+    "bio": "Patient, intimate narrator with a talent for large casts and long novels.",
+    "avatarSymbol": "waveform",
+    "followers": 8760,
+    "avatarImage": "avatar-person-11"
+  },
+  {
+    "id": "narrator-owen-tate",
+    "name": "Owen Tate",
+    "bio": "Rugged, sea-tested voice that suits maritime and strategy titles.",
+    "avatarSymbol": "person.wave.2.fill",
+    "followers": 7290,
+    "avatarImage": "avatar-person-09"
+  }
+]
