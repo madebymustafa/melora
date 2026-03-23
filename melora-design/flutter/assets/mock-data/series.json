@@ -1,0 +1,17 @@
+[
+  {
+    "id": "series-lotr",
+    "title": "The Lord of the Rings Trilogy",
+    "bookIds": [
+      "book-the-lord-of-the-rings",
+      "book-the-two-towers"
+    ]
+  },
+  {
+    "id": "series-dune",
+    "title": "Dune",
+    "bookIds": [
+      "book-dune"
+    ]
+  }
+]
