@@ -1,0 +1,212 @@
+[
+ {
+  "name": "icon-home",
+  "figma": "23:6748",
+  "sfSymbolEquivalent": "house"
+ },
+ {
+  "name": "icon-feed",
+  "figma": "23:6865",
+  "sfSymbolEquivalent": "square.stack"
+ },
+ {
+  "name": "icon-bookshelf",
+  "figma": "23:7389",
+  "sfSymbolEquivalent": "books.vertical"
+ },
+ {
+  "name": "icon-account",
+  "figma": "23:7311",
+  "sfSymbolEquivalent": "person.crop.circle"
+ },
+ {
+  "name": "icon-explore",
+  "figma": "23:6977",
+  "sfSymbolEquivalent": "magnifyingglass"
+ },
+ {
+  "name": "icon-search",
+  "figma": "23:6472",
+  "sfSymbolEquivalent": "magnifyingglass"
+ },
+ {
+  "name": "icon-clock",
+  "figma": "23:7748",
+  "sfSymbolEquivalent": "clock"
+ },
+ {
+  "name": "icon-globe",
+  "figma": "23:6927",
+  "sfSymbolEquivalent": "globe"
+ },
+ {
+  "name": "icon-calendar",
+  "figma": "23:7392",
+  "sfSymbolEquivalent": "calendar"
+ },
+ {
+  "name": "icon-microphone",
+  "figma": "23:7352",
+  "sfSymbolEquivalent": "mic"
+ },
+ {
+  "name": "icon-back",
+  "figma": "23:7717",
+  "sfSymbolEquivalent": "chevron.left"
+ },
+ {
+  "name": "icon-chevron-right",
+  "figma": "23:7296",
+  "sfSymbolEquivalent": "chevron.right"
+ },
+ {
+  "name": "icon-chevron-down",
+  "figma": "23:7777",
+  "sfSymbolEquivalent": "chevron.down"
+ },
+ {
+  "name": "icon-share",
+  "figma": "23:6457",
+  "sfSymbolEquivalent": "square.and.arrow.up"
+ },
+ {
+  "name": "icon-more",
+  "figma": "23:7090",
+  "sfSymbolEquivalent": "ellipsis"
+ },
+ {
+  "name": "icon-play",
+  "figma": "23:7174",
+  "sfSymbolEquivalent": "play.fill"
+ },
+ {
+  "name": "icon-pause",
+  "figma": "23:6549",
+  "sfSymbolEquivalent": "pause.fill"
+ },
+ {
+  "name": "icon-skip-back-15",
+  "figma": "23:6515",
+  "sfSymbolEquivalent": "gobackward.15"
+ },
+ {
+  "name": "icon-skip-forward-15",
+  "figma": "23:6513",
+  "sfSymbolEquivalent": "goforward.15"
+ },
+ {
+  "name": "icon-download",
+  "figma": "23:7131",
+  "sfSymbolEquivalent": "arrow.down.circle"
+ },
+ {
+  "name": "icon-bookmark",
+  "figma": "23:7480",
+  "sfSymbolEquivalent": "bookmark"
+ },
+ {
+  "name": "icon-list",
+  "figma": "23:7029",
+  "sfSymbolEquivalent": "list.bullet"
+ },
+ {
+  "name": "icon-moon",
+  "figma": "23:6607",
+  "sfSymbolEquivalent": "moon"
+ },
+ {
+  "name": "icon-gift",
+  "figma": "23:6810",
+  "sfSymbolEquivalent": "gift"
+ },
+ {
+  "name": "icon-heart",
+  "figma": "23:6762",
+  "sfSymbolEquivalent": "heart"
+ },
+ {
+  "name": "icon-star",
+  "figma": "23:6334",
+  "sfSymbolEquivalent": "star.fill"
+ },
+ {
+  "name": "icon-bell",
+  "figma": "23:7545",
+  "sfSymbolEquivalent": "bell"
+ },
+ {
+  "name": "icon-mail",
+  "figma": "23:6658",
+  "sfSymbolEquivalent": "envelope"
+ },
+ {
+  "name": "icon-settings",
+  "figma": "23:6460",
+  "sfSymbolEquivalent": "gearshape"
+ },
+ {
+  "name": "icon-close",
+  "figma": "23:6234",
+  "sfSymbolEquivalent": "xmark"
+ },
+ {
+  "name": "icon-plus",
+  "figma": "23:6857",
+  "sfSymbolEquivalent": "plus"
+ },
+ {
+  "name": "icon-filter",
+  "figma": "23:6913",
+  "sfSymbolEquivalent": "slider.horizontal.3"
+ },
+ {
+  "name": "icon-sort",
+  "figma": "23:7643",
+  "sfSymbolEquivalent": "arrow.up.arrow.down"
+ },
+ {
+  "name": "icon-headphones",
+  "figma": "23:7109",
+  "sfSymbolEquivalent": "headphones"
+ },
+ {
+  "name": "icon-book",
+  "figma": "23:7489",
+  "sfSymbolEquivalent": "book"
+ },
+ {
+  "name": "icon-chat",
+  "figma": "23:7774",
+  "sfSymbolEquivalent": "bubble.left"
+ },
+ {
+  "name": "icon-sparkles",
+  "figma": "23:6402",
+  "sfSymbolEquivalent": "sparkles"
+ },
+ {
+  "name": "icon-check",
+  "figma": "23:7308",
+  "sfSymbolEquivalent": "checkmark"
+ },
+ {
+  "name": "icon-home-fill",
+  "figma": "23:6748",
+  "sfSymbolEquivalent": "house.fill"
+ },
+ {
+  "name": "icon-bookmark-filled",
+  "figma": "23:7480",
+  "sfSymbolEquivalent": "bookmark.fill"
+ },
+ {
+  "name": "icon-heart-filled",
+  "figma": "23:6762",
+  "sfSymbolEquivalent": "heart.fill"
+ },
+ {
+  "name": "icon-star-filled",
+  "figma": "23:6334",
+  "sfSymbolEquivalent": "star.fill"
+ }
+]
