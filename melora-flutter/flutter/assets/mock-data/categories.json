@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cat-classics",
+    "name": "Classics",
+    "symbol": "building.columns.fill",
+    "color": "#FFB300"
+  },
+  {
+    "id": "cat-mystery",
+    "name": "Mystery & Detective",
+    "symbol": "magnifyingglass",
+    "color": "#2F80FF"
+  },
+  {
+    "id": "cat-romance",
+    "name": "Romance",
+    "symbol": "heart.fill",
+    "color": "#FF2D6F"
+  },
+  {
+    "id": "cat-gothic",
+    "name": "Gothic & Horror",
+    "symbol": "moon.stars.fill",
+    "color": "#A23BFF"
+  },
+  {
+    "id": "cat-adventure",
+    "name": "Adventure",
+    "symbol": "sailboat.fill",
+    "color": "#00C2A8"
+  },
+  {
+    "id": "cat-sci-fi",
+    "name": "Science Fiction",
+    "symbol": "sparkles",
+    "color": "#00A3FF"
+  },
+  {
+    "id": "cat-philosophy",
+    "name": "Philosophy",
+    "symbol": "book.closed.fill",
+    "color": "#FF8A00"
+  },
+  {
+    "id": "cat-historical",
+    "name": "Historical Fiction",
+    "symbol": "scroll.fill",
+    "color": "#E0653A"
+  },
+  {
+    "id": "cat-fantasy",
+    "name": "Fantasy",
+    "symbol": "wand.and.stars",
+    "color": "#C04CFF"
+  },
+  {
+    "id": "cat-strategy",
+    "name": "Strategy",
+    "symbol": "flag.fill",
+    "color": "#3D5AFE"
+  }
+]
