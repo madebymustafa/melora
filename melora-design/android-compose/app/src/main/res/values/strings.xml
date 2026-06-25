@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Audiobook</string>
+    <string name="widget_continue_listening">Continue Listening</string>
+    <string name="widget_continue_listening_description">Your current book with progress and a Listen button.</string>
+</resources>
