@@ -1,0 +1,16 @@
+{
+  "name": "Alex Morgan",
+  "handle": "@alexreads",
+  "avatarSymbol": "person.crop.circle.fill",
+  "isPremium": false,
+  "listeningStreakDays": 6,
+  "minutesListenedThisWeek": 214,
+  "dailyGoalMinutes": 30,
+  "progress": {
+    "book-oblomov": 5200,
+    "book-dune": 18450,
+    "book-1984": 12600,
+    "book-the-lord-of-the-rings": 31000
+  },
+  "avatarImage": "avatar-person-06"
+}
