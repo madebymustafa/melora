@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from shared/ by syncSharedAssets. Do not edit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path
+        android:pathData="M10.4533 2.66333C12.5667 2.66333 14 4.66333 14 6.51C14 10.2633 8.10733 13.3367 8 13.3367C7.88667 13.3367 2 10.2567 2 6.50667C2 4.65 3.41333 2.67 5.53333 2.67C6.74 2.67 7.53333 3.27 7.99333 3.81C8.44667 3.27267 9.24667 2.66333 10.4533 2.66333Z"
+        android:strokeColor="#FFFAFAFA"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
