@@ -1,0 +1,108 @@
+[
+  {
+    "id": "keep-listening",
+    "title": "Keep Listening",
+    "style": "wide",
+    "bookIds": [
+      "book-oblomov",
+      "book-dune",
+      "book-ikigai",
+      "book-sapiens",
+      "book-the-lord-of-the-rings",
+      "book-the-burning-island"
+    ]
+  },
+  {
+    "id": "trending",
+    "title": "Trending Now",
+    "style": "ranked",
+    "bookIds": [
+      "book-dune",
+      "book-sapiens",
+      "book-the-lord-of-the-rings",
+      "book-1984",
+      "book-happy-you-know-it"
+    ]
+  },
+  {
+    "id": "book-of-week",
+    "title": "Book of the Week",
+    "style": "featured",
+    "bookIds": [
+      "book-oblomov",
+      "book-dune",
+      "book-ikigai",
+      "book-the-art-of-war"
+    ]
+  },
+  {
+    "id": "editors-pick",
+    "title": "Editor's Pick",
+    "style": "cover",
+    "bookIds": [
+      "book-1984",
+      "book-the-art-of-war",
+      "book-the-queen-of-hearts",
+      "book-the-antidote-for-everything",
+      "book-ikigai",
+      "book-sapiens"
+    ]
+  },
+  {
+    "id": "just-for-you",
+    "title": "Just for You",
+    "style": "cover",
+    "bookIds": [
+      "book-the-lord-of-the-rings",
+      "book-the-burning-island",
+      "book-ikigai",
+      "book-the-art-of-war",
+      "book-oblomov"
+    ]
+  },
+  {
+    "id": "coming-next-week",
+    "title": "Coming Next Week",
+    "style": "featured",
+    "bookIds": [
+      "book-dune",
+      "book-the-lord-of-the-rings",
+      "book-1984",
+      "book-sapiens"
+    ]
+  },
+  {
+    "id": "because-you-finished",
+    "title": "Because You Finished",
+    "style": "cover",
+    "bookIds": [
+      "book-1984",
+      "book-the-lord-of-the-rings",
+      "book-sapiens",
+      "book-the-queen-of-hearts",
+      "book-happy-you-know-it"
+    ]
+  },
+  {
+    "id": "you-might-like",
+    "title": "You Might Also Like",
+    "style": "cover",
+    "bookIds": [
+      "book-happy-you-know-it",
+      "book-the-antidote-for-everything",
+      "book-the-queen-of-hearts",
+      "book-ikigai",
+      "book-the-burning-island",
+      "book-oblomov"
+    ]
+  },
+  {
+    "id": "short-reads",
+    "title": "Short Reads (Under 3 Hours)",
+    "style": "cover",
+    "bookIds": [
+      "book-the-art-of-war",
+      "book-ikigai"
+    ]
+  }
+]
