@@ -42,3 +42,5 @@ cd melora-jetpack-compose/android-compose
 ```
 
 Open the Xcode project for the SwiftUI build.
+
+Build output and local tool caches are listed in `.gitignore`.
