@@ -21,7 +21,7 @@ melora-swiftui/         SwiftUI delivery
 
 `melora-design/shared` holds the mock catalog JSON, audiobook covers, icons, fonts, images, and audio samples used across platforms. Each platform folder also keeps a synchronized copy under `shared/`.
 
-The Figma source is at `melora-design/figma/melora.fig`. The Xcode project is at `melora-design/swiftui/Audiobook.xcodeproj`.
+The Figma source is at `melora-design/figma/melora.fig`; open it in Figma rather than editing the binary file as text. The Xcode project is at `melora-design/swiftui/Audiobook.xcodeproj`.
 
 Run `melora-design/shared/scripts/sync-mock-data.sh` after changing files in `melora-design/shared/mock-data`.
 
