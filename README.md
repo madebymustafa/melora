@@ -23,7 +23,7 @@ melora-swiftui/         SwiftUI delivery
 
 The Figma source is at `melora-design/figma/melora.fig`; open it in Figma rather than editing the binary file as text. The Xcode project is at `melora-design/swiftui/Audiobook.xcodeproj`.
 
-Run `melora-design/shared/scripts/sync-mock-data.sh` after changing files in `melora-design/shared/mock-data`.
+Run `melora-design/shared/scripts/sync-mock-data.sh` after changing files in `melora-design/shared/mock-data`. The Android Gradle build also syncs shared assets on every build.
 
 ## Running
 
