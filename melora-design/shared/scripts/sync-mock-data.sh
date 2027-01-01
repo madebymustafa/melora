@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Copies the canonical mock data (shared/mock-data) and audio samples
-# (shared/audio-samples) into every platform project. The Android project
-# syncs everything else from shared/ (images, icons, fonts) as well.
+# (shared/audio-samples) into the SwiftUI resources and triggers the Android
+# asset sync. The Android project syncs everything else from shared/
+# (images, icons, fonts) as well.
 # Run from anywhere:  ./shared/scripts/sync-mock-data.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
